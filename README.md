@@ -5,9 +5,9 @@
 **The new generation of the DEW MD WhatsApp bot — faster, smarter and easier to deploy.**
 
 <p>
-  <a href="https://github.com/hansadj/DEW-MD-X/stargazers"><img src="https://img.shields.io/github/stars/hansadj/DEW-MD-X?style=for-the-badge&logo=github&color=B700FB&label=Stars" alt="Stars"></a>
-  <a href="https://github.com/hansadj/DEW-MD-X/network/members"><img src="https://img.shields.io/github/forks/hansadj/DEW-MD-X?style=for-the-badge&logo=github&color=25D366&label=Forks" alt="Forks"></a>
-  <a href="https://github.com/hansadj/DEW-MD-X/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge" alt="License"></a>
+  <a href="https://github.com/dewcoders/DEW-MD-XPRO/stargazers"><img src="https://img.shields.io/github/stars/dewcoders/DEW-MD-XPRO?style=for-the-badge&logo=github&color=B700FB&label=Stars" alt="Stars"></a>
+  <a href="https://github.com/dewcoders/DEW-MD-XPRO/network/members"><img src="https://img.shields.io/github/forks/dewcoders/DEW-MD-XPRO?style=for-the-badge&logo=github&color=25D366&label=Forks" alt="Forks"></a>
+  <a href="https://github.com/dewcoders/DEW-MD-XPRO/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue?style=for-the-badge" alt="License"></a>
   <img src="https://img.shields.io/badge/Node.js-20%2B-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/WhatsApp-Baileys-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
 </p>
@@ -15,7 +15,7 @@
 <p>
   <a href="https://dewcoders.pages.dev/"><img src="https://img.shields.io/badge/%F0%9F%94%A7%20Pair%20Now-dewcoders.pages.dev-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Pair Now"></a>
   <a href="https://whatsapp.com/channel/0029Vb10Jv560eBfnX6Jaa3Y"><img src="https://img.shields.io/badge/Join-WhatsApp%20Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Channel"></a>
-  <a href="https://github.com/hansadj/DEW-MD-X/fork"><img src="https://img.shields.io/badge/Fork-DEW%20MD%20X-181717?style=for-the-badge&logo=github" alt="Fork"></a>
+  <a href="https://github.com/dewcoders/DEW-MD-XPRO/fork"><img src="https://img.shields.io/badge/Fork-DEW%20MD%20X-181717?style=for-the-badge&logo=github" alt="Fork"></a>
 </p>
 
 <sub>Built with ❤️ by <b>Hansa Dewmina</b> · Powered by <a href="https://github.com/WhiskeySockets/Baileys">Baileys</a></sub>
@@ -103,7 +103,7 @@ Get DEW MD X online in four steps:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/hansadj/DEW-MD-X.git
+git clone https://github.com/dewcoders/DEW-MD-XPRO.git
 cd DEW-MD-X
 
 # 2. Install dependencies
@@ -126,7 +126,7 @@ npm start
 
 - **Fork** the repository to your own GitHub account:
   <br>
-  <a href="https://github.com/hansadj/DEW-MD-X/fork"><img src="https://img.shields.io/badge/FORK%20DEW%20MD%20X-Click%20Here-181717?style=for-the-badge&logo=github" alt="Fork DEW MD X"></a>
+  <a href="https://github.com/dewcoders/DEW-MD-XPRO/fork"><img src="https://img.shields.io/badge/FORK%20DEW%20MD%20X-Click%20Here-181717?style=for-the-badge&logo=github" alt="Fork DEW MD X"></a>
 - **Or** download the ZIP and extract it.
 
 ### Step 2 — Pair Your WhatsApp Number
@@ -367,7 +367,7 @@ The image includes Node 22, FFmpeg, ImageMagick and WebP support — nothing els
 sudo apt update
 sudo apt install -y git ffmpeg imagemagick webp nodejs npm
 
-git clone https://github.com/hansadj/DEW-MD-X.git
+git clone https://github.com/dewcoders/DEW-MD-XPRO.git
 cd DEW-MD-X
 npm install
 npm install -g pm2
@@ -388,11 +388,11 @@ pm2 stop dew-md-x      # stop
 
 ### Replit
 
-[<img src="https://img.shields.io/badge/Deploy%20to-Replit-F26207?style=for-the-badge&logo=replit&logoColor=white" width="180" />](https://replit.com/github/hansadj/DEW-MD-X)
+[<img src="https://img.shields.io/badge/Deploy%20to-Replit-F26207?style=for-the-badge&logo=replit&logoColor=white" width="180" />](https://replit.com/github/dewcoders/DEW-MD-XPRO)
 
 ### Glitch
 
-[<img src="https://img.shields.io/badge/Deploy%20to-Glitch-3333FF?style=for-the-badge&logo=glitch&logoColor=white" width="180" />](https://glitch.com/edit/#!/import/github/hansadj/DEW-MD-X)
+[<img src="https://img.shields.io/badge/Deploy%20to-Glitch-3333FF?style=for-the-badge&logo=glitch&logoColor=white" width="180" />](https://glitch.com/edit/#!/import/github/dewcoders/DEW-MD-XPRO)
 
 ### GitHub Actions (Optional CI)
 
@@ -497,8 +497,8 @@ pm2 restart DEW-MD                 # restart the bot
 
 ### ⭐ If DEW MD X helped you, please give the repo a star!
 
-<a href="https://github.com/hansadj/DEW-MD-X/stargazers">
-  <img src="https://img.shields.io/github/stars/hansadj/DEW-MD-X?style=for-the-badge&logo=github&color=B700FB&label=Star%20DEW%20MD%20X" alt="Star DEW MD X">
+<a href="https://github.com/dewcoders/DEW-MD-XPRO/stargazers">
+  <img src="https://img.shields.io/github/stars/dewcoders/DEW-MD-XPRO?style=for-the-badge&logo=github&color=B700FB&label=Star%20DEW%20MD%20X" alt="Star DEW MD X">
 </a>
 
 <sub>© 2026 DEW MD X · Licensed under the Apache License 2.0</sub>
